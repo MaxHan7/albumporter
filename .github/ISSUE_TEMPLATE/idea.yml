@@ -1,0 +1,20 @@
+name: Workflow or feature request
+description: Tell us what would make your next archive easier.
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Please use fictional examples and keep photos and account details private.
+  - type: textarea
+    id: need
+    attributes:
+      label: What were you trying to do?
+      description: What did you try already and where did you get stuck?
+    validations:
+      required: true
+  - type: textarea
+    id: success
+    attributes:
+      label: What would a good result look like?
+    validations:
+      required: true

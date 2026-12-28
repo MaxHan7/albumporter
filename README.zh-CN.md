@@ -1,0 +1,30 @@
+# AlbumPorter 家庭相册归档
+
+**合照只存一份，家人各自保留相册。**
+
+[打开中文体验页](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=zh) · [下载独立应用](https://github.com/MaxHan7/albumporter/releases/latest/download/AlbumPorter.html) · [English](README.md) · [公测反馈](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=zh#feedback)
+
+把多个 Google 相册账号的 Takeout ZIP 整理到同一块硬盘。相同文件只写一次，同名相册按来源保留，每个人都可以单独拿回自己的原件和离线相册。公测版免费。应用只在本机处理文件。
+
+## 先试示例
+
+1. 下载 `AlbumPorter.html`，用桌面版 Chrome 或 Edge 打开。无需安装、登录或联网。也可[下载便携 ZIP](https://github.com/MaxHan7/albumporter/releases/download/v0.2.0/AlbumPorter-0.2.0.zip) 后解压到新目录。请在 Releases 里选择带产品名的文件，GitHub 的 Source code 压缩包仅含公开文档等仓库资料。
+2. 小满和阿远各有 6 张照片，其中 3 张相同。合并后只存 9 张。打开两本同名的《海边日记》会看到不同内容。示例照片均为生成图。
+3. 点「试导出个人副本」，用「逐张检查」取消勾选不想交出去的照片。点「导出 ZIP」，完成后用「立即核对」选择刚下载的个人压缩包。
+4. 把个人 ZIP 解压到空文件夹，打开 `Gallery.html` 即可离线浏览。移动时要带上同级 `Photos` 文件夹。
+
+![两份示例图库的内容对比](images/chinese.png)
+
+## 使用真实文件
+
+- 在 [Google Takeout](https://takeout.google.com/) 只选择 Google 相册，选择需要的年份和相册，使用 ZIP。记录分包总数并保留全部原包。导入时无需解压 Takeout ZIP。
+- 点「导入 ZIP」，给每个账号起一个不同的来源名。同账号后续的分包务必选择「继续导入到」对应来源。先试小包，再导入重要资料。
+- 实际备份建议选「保存到文件夹」，指定一个新的空文件夹。临时预览上限约 192 MiB，关闭或刷新后会清空。中断时重新打开原归档，用原来源名添加相同 ZIP。不要同时用多个窗口写同一个目录。
+- 到「归档记录」检查跳过项、缺号和日期冲突，执行校验。交给家人请选择「个人副本」，确认来源与照片范围。手动排除只影响这次的个人导出。
+- 内容长度与 SHA-256 一致的文件才会合并。不会自动删改原包、写回 EXIF 或合并修图版本。只能减少导出后的本地占用。程序不能证明云端没有遗漏，请保留原 ZIP 与另一份独立备份。
+
+**注意隐私**　完整归档未加密，里面的所有来源、原始文件名及 JSON 都能看到。个人副本也可能含 GPS 等原始信息。分享前请核对文件，只打开可信来源的 HTML。
+
+[提交反馈](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=zh#feedback)或[用示例报告问题](https://github.com/MaxHan7/albumporter/issues/new/choose)。请勿在公开工单中附照片、压缩包、真实路径或个人资料。当前为免费公测，问卷中的 19 美元买断仅用于了解付费意愿，不接受预订或付款。
+
+本项目为独立开发的应用，与 Google 无隶属关系。
