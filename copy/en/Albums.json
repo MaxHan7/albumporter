@@ -1,0 +1,114 @@
+{
+  "format": "albumporter-view/1",
+  "title": "Mia",
+  "albums": [
+    {
+      "id": 0,
+      "source": "Mia",
+      "title": "Mount Fuji",
+      "folder": "Mount Fuji",
+      "files": [
+        "Photos/000001_Fuji.jpg",
+        "Photos/000002_Train.jpg",
+        "Photos/000004_Lanterns.jpg"
+      ]
+    },
+    {
+      "id": 1,
+      "source": "Mia",
+      "title": "Seaside",
+      "folder": "Seaside",
+      "files": [
+        "Photos/000002_Train.jpg",
+        "Photos/000005_Sunset.jpg"
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "file": "Photos/000001_Fuji.jpg",
+      "sha256": "13435695873599515b3d35268088f64f73efbd1f3715041833aa6cc3adcb926e",
+      "bytes": 57324,
+      "names": [
+        "Fuji.jpg"
+      ],
+      "sources": [
+        "Mia"
+      ],
+      "albums": [
+        0
+      ],
+      "dates": [
+        "2025-11-25"
+      ]
+    },
+    {
+      "file": "Photos/000002_Train.jpg",
+      "sha256": "0eea4bbbf312d8255bd3751a602ef57d5427df7c7f50a0b20fe9959b872332d7",
+      "bytes": 52434,
+      "names": [
+        "Train.jpg",
+        "Train-copy.jpg"
+      ],
+      "sources": [
+        "Mia"
+      ],
+      "albums": [
+        0,
+        1
+      ],
+      "dates": [
+        "2025-11-26"
+      ]
+    },
+    {
+      "file": "Photos/000003_Mugi.jpg",
+      "sha256": "1ac2efaf9901d0c84365b6ae0f5e718928641ec4e50cfd56f08b8bbb08f9e47a",
+      "bytes": 41857,
+      "names": [
+        "Mugi.jpg"
+      ],
+      "sources": [
+        "Mia"
+      ],
+      "albums": [],
+      "dates": [
+        "2026-04-26"
+      ]
+    },
+    {
+      "file": "Photos/000004_Lanterns.jpg",
+      "sha256": "082a4194ca4554a14ec074e771c283685bbb1fd5e2af4b09f1c0e7bc9320344a",
+      "bytes": 55111,
+      "names": [
+        "Lanterns.jpg"
+      ],
+      "sources": [
+        "Mia"
+      ],
+      "albums": [
+        0
+      ],
+      "dates": [
+        "2025-11-27"
+      ]
+    },
+    {
+      "file": "Photos/000005_Sunset.jpg",
+      "sha256": "29eac4e69e2c3d00c336659259f8e9ecd1093db5540c793b43d96de96529f4c4",
+      "bytes": 36586,
+      "names": [
+        "Sunset.jpg"
+      ],
+      "sources": [
+        "Mia"
+      ],
+      "albums": [
+        1
+      ],
+      "dates": [
+        "2026-06-02"
+      ]
+    }
+  ]
+}

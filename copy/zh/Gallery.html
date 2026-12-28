@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; media-src 'self' file:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>AlbumPorter · 离线相册</title>
+<style>
+*{box-sizing:border-box}body{color:#192d32;background:#f9faf8;margin:0;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}header,main,footer{max-width:1240px;margin:auto;padding:24px 5%}header,nav,#tools{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}header{border-bottom:1px solid #dce2e1;color:#435d62}header b{font-size:20px;color:#0a7365}h1{font-size:clamp(22px,4vw,34px);letter-spacing:-.04em;margin:0;overflow-wrap:anywhere}#tools{justify-content:flex-start;margin:20px 0}button,input,select,a{font:inherit;color:inherit;background:white;min-height:42px;border-radius:10px;border:1px solid #c9d5d2;padding:8px 14px;max-width:100%}button,a,select{cursor:pointer}button:hover,a:hover{border-color:#0a7365}button:disabled{opacity:.5;cursor:default}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(226px,100%),1fr));gap:20px 14px}#grid button{border:0;text-align:left;padding:0;background:none;overflow:hidden}#grid img,.fallback{display:grid;place-items:center;border-radius:12px;aspect-ratio:1.45;width:100%;object-fit:cover;background:#e1eae7;color:#335d59}#grid span{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;margin-top:7px;font-weight:600}footer,small{color:#53696c}nav{margin-top:26px}dialog{width:min(920px,94%);border:0;border-radius:18px;padding:18px;background:#fff;color:inherit}dialog::backdrop{background:#0d201fe8}dialog img,video{object-fit:contain;width:100%;max-height:62vh;border-radius:10px;background:#142727}#caption{overflow-wrap:anywhere;padding-top:10px}a{text-decoration:none}small{display:block}#lang{font-size:13px}#count{margin-left:auto}b{letter-spacing:-.03em}@media(max-width:580px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}input,select{width:100%}dialog nav{justify-content:center}}
+</style>
+<header><b>AlbumPorter</b><button type="button" id="lang">English</button></header>
+<main><h1 id="title"></h1><div id="tools"><select id="set" aria-label="相册 Album"></select><input id="find" type="search" aria-label="搜索 Search"><span id="count" role="status"></span></div>
+<section id="grid"></section><nav><button id="prev"></button><span id="page"></span><button id="next"></button></nav></main>
+<footer id="foot"></footer><dialog id="detail"><div id="stage"></div><div id="caption"></div><nav><button id="left">←</button><button id="right">→</button><a id="save" download></a><button id="close"></button></nav></dialog>
+<script type="application/json" id="data">{"format":"albumporter-view/1","title":"小满","albums":[{"id":0,"source":"小满","title":"富士山下","folder":"富士山下","files":["Photos/000001_Fuji.jpg","Photos/000002_Train.jpg","Photos/000004_Lanterns.jpg"]},{"id":1,"source":"小满","title":"海边日记","folder":"海边日记","files":["Photos/000002_Train.jpg","Photos/000005_Sunset.jpg"]}],"photos":[{"file":"Photos/000001_Fuji.jpg","sha256":"13435695873599515b3d35268088f64f73efbd1f3715041833aa6cc3adcb926e","bytes":57324,"names":["Fuji.jpg"],"sources":["小满"],"albums":[0],"dates":["2025-11-25"]},{"file":"Photos/000002_Train.jpg","sha256":"0eea4bbbf312d8255bd3751a602ef57d5427df7c7f50a0b20fe9959b872332d7","bytes":52434,"names":["Train.jpg","Train-copy.jpg"],"sources":["小满"],"albums":[0,1],"dates":["2025-11-26"]},{"file":"Photos/000003_Mugi.jpg","sha256":"1ac2efaf9901d0c84365b6ae0f5e718928641ec4e50cfd56f08b8bbb08f9e47a","bytes":41857,"names":["Mugi.jpg"],"sources":["小满"],"albums":[],"dates":["2026-04-26"]},{"file":"Photos/000004_Lanterns.jpg","sha256":"082a4194ca4554a14ec074e771c283685bbb1fd5e2af4b09f1c0e7bc9320344a","bytes":55111,"names":["Lanterns.jpg"],"sources":["小满"],"albums":[0],"dates":["2025-11-27"]},{"file":"Photos/000005_Sunset.jpg","sha256":"29eac4e69e2c3d00c336659259f8e9ecd1093db5540c793b43d96de96529f4c4","bytes":36586,"names":["Sunset.jpg"],"sources":["小满"],"albums":[1],"dates":["2026-06-02"]}]}</script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id),data=JSON.parse($('data').textContent),el=(tag,txt)=>{const node=document.createElement(tag);if(txt!==undefined)node.textContent=txt;return node}
+let en=location.hash==='#en'||(location.hash!=='#zh'&&!/^zh/i.test(navigator.language||'en')),page=0,items=[],selected=0
+const t=(a,b)=>en?b:a, size=48, link=row=>'./'+row.file.split('/').map(encodeURIComponent).join('/')
+function media(row,full){
+ const ext=row.file.split('.').pop().toLowerCase(),video=/^(mp4|m4v|mov|webm|ogv)$/.test(ext)
+ const fallback=()=>{const d=el('div',ext.toUpperCase()+' · '+t('请打开原件','Open original'));d.className='fallback';return d}
+ if(!/^(jpg|jpeg|jpe|jfif|png|webp|avif|bmp|gif)$/.test(ext)&&!(full&&video))return fallback()
+ const image=el(video?'video':'img');image.onerror=()=>image.replaceWith(fallback())
+ if(video)image.controls=true;else{image.loading='lazy';image.alt=row.names[0]}
+ image.src=link(row);return image
+}
+function view(i){
+ selected=(i+items.length)%items.length;const row=items[selected]
+ $('stage').replaceChildren(media(row,true));$('caption').replaceChildren(el('b',row.names.join(' · ')),el('small',row.dates.concat(row.albums.map(i=>data.albums[i].source+' / '+data.albums[i].title)).join('   ·   ')))
+ $('save').href=link(row);$('save').download=row.file.split('/').pop()
+ if(!$('detail').open)$('detail').showModal()
+}
+function render(){
+ const q=$('find').value.trim().toLowerCase(),album=Number($('set').value)
+ items=data.photos.filter(row=>(album===-1||row.albums.includes(album))&&(!q||row.names.concat(row.sources,row.dates).join(' ').toLowerCase().includes(q)))
+ const pages=Math.max(1,Math.ceil(items.length/size))
+ page=Math.max(0,Math.min(page,pages-1));$('prev').disabled=!page;$('next').disabled=page>=pages-1
+ $('count').textContent=items.length+t(' 项',' items');$('page').textContent=(page+1)+' / '+pages
+ $('grid').replaceChildren(...items.slice(page*size,(page+1)*size).map((row,k)=>{const b=el('button');b.append(media(row,false),el('span',row.names[0]),el('small',row.dates.join(' / ')||row.sources.join(' / ')));b.onclick=()=>view(page*size+k);return b}))
+ if(!items.length)$('grid').textContent=t('没有找到照片','No matches')
+}
+function labels(){
+ document.title='AlbumPorter · '+t('离线相册','Offline gallery')
+ document.documentElement.lang=en?'en':'zh-CN';$('lang').textContent=en?'简体中文':'English';$('title').textContent=data.title||t('离线相册','Offline gallery');$('find').placeholder=t('按文件名、来源或日期搜索','Name, source or date')
+ const prev=$('set').value;$('set').replaceChildren(new Option(t('全部照片与视频','All photos & videos'),'-1'),...data.albums.map(a=>new Option(a.source+' / '+a.title+' ('+a.files.length+')',String(a.id))))
+ if(prev)$('set').value=prev
+ $('prev').textContent=t('上一页','Previous');$('next').textContent=t('下一页','Next');$('save').textContent=t('下载原件','Save original');$('close').textContent=t('关闭','Close');$('foot').textContent=t('请连同此页保留旁边的文件夹。日期取自可匹配的 JSON 记录，使用 UTC。部分格式需要用系统应用打开。','Keep this page beside its folders. Dates come from matching JSON records in UTC. Some formats require a separate viewer.')
+ render()
+}
+$('set').onchange=$('find').oninput=()=>{page=0;render()};$('prev').onclick=()=>{page--;render();window.scrollTo(0,0)};$('next').onclick=()=>{page++;render();window.scrollTo(0,0)}
+$('close').onclick=()=>$('detail').close();$('detail').onclose=()=>$('stage').replaceChildren()
+$('left').onclick=()=>view(selected-1);$('right').onclick=()=>view(selected+1)
+$('detail').onkeydown=e=>{if(e.target.tagName!=='VIDEO'&&e.key==='ArrowLeft')view(selected-1);if(e.target.tagName!=='VIDEO'&&e.key==='ArrowRight')view(selected+1)}
+$('lang').onclick=()=>{en=!en;labels()};labels()
+</script></html>
