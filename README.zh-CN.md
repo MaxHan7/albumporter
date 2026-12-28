@@ -12,7 +12,7 @@
 
 想走一遍真实导入流程，可以用这套[三个 ZIP 的练习包](practice/README.md#中文练习)，试试同名不同图、同图不同名和锁定目录。附有可自行比对的预期结果。
 
-[观看 24 秒中文演示](https://raw.githubusercontent.com/MaxHan7/albumporter/main/images/tour-zh.mp4) · [English video](https://raw.githubusercontent.com/MaxHan7/albumporter/main/images/tour-en.mp4)
+[观看 24 秒中文演示](https://raw.githubusercontent.com/MaxHan7/albumporter/main/images/tour-zh.mp4) · [打开小满收到的相册](https://maxhan7.github.io/albumporter/copy/zh/Gallery.html#zh) · [核对示例 ZIP](copy/README.md#小满收到的副本)
 
 可以按视频做一次交接检查。在小满的副本中取消勾选 **Marina.jpg**，导出的 ZIP 应当只有 5 份原件、2 本相册。重新打开导出窗口时，6 份原件仍然都在。这个选择只影响当次副本。
 

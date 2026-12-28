@@ -14,7 +14,7 @@ This repository hosts the downloadable app, user guide and issue tracker. It doe
 
 ## A one-minute trial
 
-[Watch a 24-second walkthrough](https://raw.githubusercontent.com/MaxHan7/albumporter/main/images/tour-en.mp4) · [中文演示](https://raw.githubusercontent.com/MaxHan7/albumporter/main/images/tour-zh.mp4)
+[Watch a 24-second walkthrough](https://raw.githubusercontent.com/MaxHan7/albumporter/main/images/tour-en.mp4) · [Open the gallery Mia receives](https://maxhan7.github.io/albumporter/copy/en/Gallery.html#en) · [Check the sample ZIP](copy/README.md)
 
 One quick privacy check from the video is worth trying. Leave out **Marina.jpg** from Mia’s personal export. You should get five originals and two albums in the ZIP. Reopen the export dialog and all six originals will be available again. This choice only affects that one copy.
 
