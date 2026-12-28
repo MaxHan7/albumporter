@@ -4,6 +4,8 @@
 
 [Open the app](https://maxhan7.github.io/albumporter/#en) · [Download for offline use](https://github.com/MaxHan7/albumporter/releases/latest/download/AlbumPorter.html) · [Website](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=en) · [中文版](README.zh-CN.md) · [Leave feedback](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=en#feedback)
 
+**New here?** [Get the offline starter kit](starter/README.md). One ZIP includes the app, a separate ZIP checker, practice files and two short videos. Extract it and open `00-Start-Here.html`.
+
 ![AlbumPorter. Merge Google Photos exports and keep a copy for each person.](images/cover.jpg)
 
 AlbumPorter combines Google Photos Takeout ZIPs from different accounts on your own computer. It stores each identical original once, keeps track of every source and lets you give a person a copy of their photos and albums. The free public beta runs in a single HTML file. No account, cloud storage or installation required.
@@ -24,6 +26,8 @@ One quick privacy check from the video is worth trying. Leave out **Marina.jpg**
 ![Sample archive with two accounts and an overlap of three photos](images/overview.png)
 
 ## Using real backups
+
+[Check your ZIPs first](https://maxhan7.github.io/albumporter/takeout-zip-check.html#en). Keep one export together, enter its expected last part number and look for gaps or repeats. The checker reads ZIP directories to estimate space for recognized media and JSON before merging. It cannot verify the photos or predict exact savings. [See a worked example](https://albumporter.golden-teal-7070.chatgpt.site/takeout-zip-check.html#en).
 
 **Want to try the import first?** [Practice with three small ZIPs](practice/README.md) containing a name collision, a renamed duplicate and a locked-folder photo. Check both recipients’ files against the expected results without using your own library.
 

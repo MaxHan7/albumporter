@@ -8,6 +8,8 @@
 
 ## 先试示例
 
+[下载离线入门包](starter/README.md#中文说明)。把应用、分包检查、练习文件和中英文视频一次带走。解压后打开 `00-Start-Here.html`，后续练习可以断网完成。
+
 想走一遍真实导入流程，可以用这套[三个 ZIP 的练习包](practice/README.md#中文练习)，试试同名不同图、同图不同名和锁定目录。附有可自行比对的预期结果。
 
 [观看 24 秒中文演示](https://raw.githubusercontent.com/MaxHan7/albumporter/main/images/tour-zh.mp4) · [English video](https://raw.githubusercontent.com/MaxHan7/albumporter/main/images/tour-en.mp4)
@@ -22,6 +24,8 @@
 ![两份示例图库的内容对比](images/chinese.png)
 
 ## 使用真实文件
+
+可以先[检查 ZIP 分包](https://maxhan7.github.io/albumporter/takeout-zip-check.html#zh)。一次选择同一轮导出的 ZIP，填入预计末包号，确认缺号和重号。工具根据目录中可识别的媒体与 JSON 估算合并前的空间，不验证照片内容或预测准确节省量。[查看分包检查示例](https://albumporter.golden-teal-7070.chatgpt.site/takeout-zip-check.html#zh)。
 
 - 在 [Google Takeout](https://takeout.google.com/) 只选择 Google 相册，选择需要的年份和相册，使用 ZIP。记录分包总数并保留全部原包。导入时无需解压 Takeout ZIP。
 - 点「导入 ZIP」，给每个账号起一个不同的来源名。同账号后续的分包务必选择「继续导入到」对应来源。先试小包，再导入重要资料。
