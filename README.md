@@ -2,7 +2,7 @@
 
 **Store a shared photo once. Give both people their own copy.**
 
-[Try the demo](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=en) · [Download the offline app](https://github.com/MaxHan7/albumporter/releases/latest/download/AlbumPorter.html) · [中文版](README.zh-CN.md) · [Leave feedback](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=en#feedback)
+[Open the app](https://maxhan7.github.io/albumporter/#en) · [Download for offline use](https://github.com/MaxHan7/albumporter/releases/latest/download/AlbumPorter.html) · [Website](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=en) · [中文版](README.zh-CN.md) · [Leave feedback](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=en#feedback)
 
 ![AlbumPorter. Merge Google Photos exports and keep a copy for each person.](images/cover.jpg)
 
@@ -24,6 +24,8 @@ One quick privacy check from the video is worth trying. Leave out **Marina.jpg**
 ![Sample archive with two accounts and an overlap of three photos](images/overview.png)
 
 ## Using real backups
+
+**Want to try the import first?** [Practice with three small ZIPs](practice/README.md) containing a name collision, a renamed duplicate and a locked-folder photo. Check both recipients’ files against the expected results without using your own library.
 
 - In [Google Takeout](https://takeout.google.com/) export Google Photos as ZIP. Record the number of parts, the accounts and the albums you selected. Keep the Takeout ZIPs compressed.
 - Start with a small test set. Select **Import ZIPs**. Assign one unique source label per account. Add later parts under the same label. Importing your own data replaces the sample view.

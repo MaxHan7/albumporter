@@ -2,11 +2,13 @@
 
 **合照只存一份，家人各自保留相册。**
 
-[打开中文体验页](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=zh) · [下载独立应用](https://github.com/MaxHan7/albumporter/releases/latest/download/AlbumPorter.html) · [English](README.md) · [公测反馈](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=zh#feedback)
+[直接打开应用](https://maxhan7.github.io/albumporter/#zh) · [下载离线版](https://github.com/MaxHan7/albumporter/releases/latest/download/AlbumPorter.html) · [官网](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=zh) · [English](README.md) · [公测反馈](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=zh#feedback)
 
 把多个 Google 相册账号的 Takeout ZIP 整理到同一块硬盘。相同文件只写一次，同名相册按来源保留，每个人都可以单独拿回自己的原件和离线相册。公测版免费。应用只在本机处理文件。
 
 ## 先试示例
+
+想走一遍真实导入流程，可以用这套[三个 ZIP 的练习包](practice/README.md#中文练习)，试试同名不同图、同图不同名和锁定目录。附有可自行比对的预期结果。
 
 [观看 24 秒中文演示](https://raw.githubusercontent.com/MaxHan7/albumporter/main/images/tour-zh.mp4) · [English video](https://raw.githubusercontent.com/MaxHan7/albumporter/main/images/tour-en.mp4)
 
