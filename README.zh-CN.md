@@ -8,6 +8,10 @@
 
 ## 先试示例
 
+[观看 24 秒中文演示](https://raw.githubusercontent.com/MaxHan7/albumporter/main/images/tour-zh.mp4) · [English video](https://raw.githubusercontent.com/MaxHan7/albumporter/main/images/tour-en.mp4)
+
+可以按视频做一次交接检查。在小满的副本中取消勾选 **Marina.jpg**，导出的 ZIP 应当只有 5 份原件、2 本相册。重新打开导出窗口时，6 份原件仍然都在。这个选择只影响当次副本。
+
 1. 下载 `AlbumPorter.html`，用桌面版 Chrome 或 Edge 打开。无需安装、登录或联网。也可[下载便携 ZIP](https://github.com/MaxHan7/albumporter/releases/download/v0.2.0/AlbumPorter-0.2.0.zip) 后解压到新目录。请在 Releases 里选择带产品名的文件，GitHub 的 Source code 压缩包仅含公开文档等仓库资料。
 2. 小满和阿远各有 6 张照片，其中 3 张相同。合并后只存 9 张。打开两本同名的《海边日记》会看到不同内容。示例照片均为生成图。
 3. 点「试导出个人副本」，用「逐张检查」取消勾选不想交出去的照片。点「导出 ZIP」，完成后用「立即核对」选择刚下载的个人压缩包。

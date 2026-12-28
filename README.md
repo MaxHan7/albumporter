@@ -12,6 +12,10 @@ This repository hosts the downloadable app, user guide and issue tracker. It doe
 
 ## A one-minute trial
 
+[Watch a 24-second walkthrough](https://raw.githubusercontent.com/MaxHan7/albumporter/main/images/tour-en.mp4) · [中文演示](https://raw.githubusercontent.com/MaxHan7/albumporter/main/images/tour-zh.mp4)
+
+One quick privacy check from the video is worth trying. Leave out **Marina.jpg** from Mia’s personal export. You should get five originals and two albums in the ZIP. Reopen the export dialog and all six originals will be available again. This choice only affects that one copy.
+
 1. [Download AlbumPorter.html](https://github.com/MaxHan7/albumporter/releases/latest/download/AlbumPorter.html) and open it in desktop Chrome or Edge. You can disconnect first. Prefer ZIP? [Get the complete offline kit](https://github.com/MaxHan7/albumporter/releases/download/v0.2.0/AlbumPorter-0.2.0.zip) and extract the kit to a new folder.
 2. In the sample, Mia and Leo each have six photos. They share three. The archive stores nine different originals in total. Select **In both** to see the overlap. Their two albums named **Seaside** have different contents.
 3. On Overview, select **Try a personal export**, then **Review photos**. Uncheck any file you want to leave out of this copy. Export the ZIP. Choose **Verify now** and select the saved ZIP to check it against its index.
