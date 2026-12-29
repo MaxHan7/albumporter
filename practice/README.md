@@ -1,5 +1,7 @@
 # Two photos named Sunset.jpg
 
+[Compare the two exported ZIPs in your browser](https://albumporter.golden-teal-7070.chatgpt.site/handoff?src=guide&lang=en). The online preview uses the two copies you get from this exercise. Check Mia.zip and Leo.zip against the same receipt. Only Mia.zip should match. You can also start with the original practice files below.
+
 **Can your archive keep two different pictures with the same name, spot the same picture under another name and leave a private photo out of a handoff?** Try it on four generated photos. No personal library required.
 
 [Open AlbumPorter](https://maxhan7.github.io/albumporter/#en) · [Get the practice kit, 393 KiB](https://raw.githubusercontent.com/MaxHan7/albumporter/main/practice/AlbumPorter-Practice.zip) · [Checksum](SHA256SUMS.txt) · [中文练习](#中文练习)
@@ -27,6 +29,8 @@ The in-memory workspace clears on refresh. With real photos, retain all original
 [Report a different result with this sample](https://github.com/MaxHan7/albumporter/issues/new/choose) · [Share a short vote](https://albumporter.golden-teal-7070.chatgpt.site/?src=guide&lang=en#feedback). Please leave private files and filenames out of public reports.
 
 ## 中文练习
+
+[在网页里对照导出的两份 ZIP](https://albumporter.golden-teal-7070.chatgpt.site/handoff?src=guide&lang=zh)。页面用的就是这套练习文件导出的两份个人副本。试着核对小满的交接单，只有 Mia.zip 应该通过。也可以从下方原始练习包开始操作。
 
 **两张照片都叫 Sunset.jpg，应该合并吗？** 这个包里有四张生成的练习图，能验证同名冲突、改名后的重复文件，以及锁定目录里照片的导出范围。
 

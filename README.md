@@ -4,7 +4,9 @@
 
 [Open the app](https://maxhan7.github.io/albumporter/#en) · [Download for offline use](https://github.com/MaxHan7/albumporter/releases/latest/download/AlbumPorter.html) · [Website](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=en) · [中文版](README.zh-CN.md) · [Leave feedback](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=en#feedback)
 
-**New here?** [Get the offline starter kit](starter/README.md). One ZIP includes the app, a separate ZIP checker, practice files and two short videos. Extract it and open `00-Start-Here.html`.
+**On your phone?** [See the five photos Mia received](https://maxhan7.github.io/albumporter/copy/en/Gallery.html#en) or [try a handoff](https://albumporter.golden-teal-7070.chatgpt.site/handoff?src=github&lang=en). Compare two photos named Sunset.jpg and try the wrong ZIP against Mia’s receipt. Both examples use generated photos.
+
+**On a Windows PC?** [Get the offline starter kit](starter/README.md). One ZIP includes the app, a separate ZIP checker, practice files and two short videos. Extract it and open `00-Start-Here.html`.
 
 ![AlbumPorter. Merge Google Photos exports and keep a copy for each person.](images/cover.jpg)
 
@@ -14,7 +16,7 @@ This repository hosts the downloadable app, user guide and issue tracker. It doe
 
 ## A one-minute trial
 
-[Watch a 24-second walkthrough](https://raw.githubusercontent.com/MaxHan7/albumporter/main/images/tour-en.mp4) · [Open the gallery Mia receives](https://maxhan7.github.io/albumporter/copy/en/Gallery.html#en) · [Check the sample ZIP](copy/README.md)
+[Watch a 24-second walkthrough](https://raw.githubusercontent.com/MaxHan7/albumporter/main/images/tour-en.mp4) · [Check the sample ZIP](copy/README.md)
 
 One quick privacy check from the video is worth trying. Leave out **Marina.jpg** from Mia’s personal export. You should get five originals and two albums in the ZIP. Reopen the export dialog and all six originals will be available again. This choice only affects that one copy.
 
@@ -50,7 +52,7 @@ One quick privacy check from the video is worth trying. Leave out **Marina.jpg**
 
 [Share a three-question vote](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=en#feedback) or [report a reproducible problem](https://github.com/MaxHan7/albumporter/issues/new/choose). Please use the sample to describe the issue. **Do not attach private photos, archive indexes, ZIPs, screenshots of personal libraries or filenames.**
 
-The beta is free. We’re asking whether a future stable release would be worth $19 per household as a one-time purchase. No checkout or preorders are open.
+The beta is free. The main survey asks about a future stable release at $19 per household. The handoff exercise separately asks about a possible household edition with cross-ZIP comparisons and receipt checks. Those two features are a preview. No checkout or preorders are open.
 
 [Releases and checksums](https://github.com/MaxHan7/albumporter/releases) · [Third-party notices](THIRD-PARTY.txt)
 

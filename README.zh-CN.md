@@ -6,13 +6,15 @@
 
 把多个 Google 相册账号的 Takeout ZIP 整理到同一块硬盘。相同文件只写一次，同名相册按来源保留，每个人都可以单独拿回自己的原件和离线相册。公测版免费。应用只在本机处理文件。
 
+**用手机看效果**　[打开小满收到的五张照片](https://maxhan7.github.io/albumporter/copy/zh/Gallery.html#zh)，或[试一遍交接](https://albumporter.golden-teal-7070.chatgpt.site/handoff?src=github&lang=zh)。先对照两张同名照片，再试试拿错 ZIP 会怎样。两组练习都用生成的示例图。
+
 ## 先试示例
 
 [下载离线入门包](starter/README.md#中文说明)。把应用、分包检查、练习文件和中英文视频一次带走。解压后打开 `00-Start-Here.html`，后续练习可以断网完成。
 
 想走一遍真实导入流程，可以用这套[三个 ZIP 的练习包](practice/README.md#中文练习)，试试同名不同图、同图不同名和锁定目录。附有可自行比对的预期结果。
 
-[观看 24 秒中文演示](https://raw.githubusercontent.com/MaxHan7/albumporter/main/images/tour-zh.mp4) · [打开小满收到的相册](https://maxhan7.github.io/albumporter/copy/zh/Gallery.html#zh) · [核对示例 ZIP](copy/README.md#小满收到的副本)
+[观看 24 秒中文演示](https://raw.githubusercontent.com/MaxHan7/albumporter/main/images/tour-zh.mp4) · [核对示例 ZIP](copy/README.md#小满收到的副本)
 
 可以按视频做一次交接检查。在小满的副本中取消勾选 **Marina.jpg**，导出的 ZIP 应当只有 5 份原件、2 本相册。重新打开导出窗口时，6 份原件仍然都在。这个选择只影响当次副本。
 
@@ -36,5 +38,7 @@
 **注意隐私**　完整归档未加密，里面的所有来源、原始文件名及 JSON 都能看到。个人副本也可能含 GPS 等原始信息。分享前请核对文件，只打开可信来源的 HTML。
 
 [提交反馈](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=zh#feedback)或[用示例报告问题](https://github.com/MaxHan7/albumporter/issues/new/choose)。请勿在公开工单中附照片、压缩包、真实路径或个人资料。当前为免费公测，问卷中的 19 美元买断仅用于了解付费意愿，不接受预订或付款。
+
+主页问卷评估未来稳定版。线上交接练习单独询问是否需要家庭版的跨副本对照和交接单核对。这两项新功能仅供预览。
 
 本项目为独立开发的应用，与 Google 无隶属关系。
