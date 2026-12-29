@@ -46,7 +46,7 @@ One quick privacy check from the video is worth trying. Leave out **Marina.jpg**
 - Only matching file lengths and SHA-256 hashes merge. Edited or recompressed photos stay separate. The app does not rewrite EXIF or reduce the initial Google download.
 - The whole library is **unencrypted**. Anyone holding it can see all sources, filenames and raw JSON. Keep it private. Photos in personal copies may still include location or other identifying metadata. Review before sharing.
 - Keep the original ZIPs and another backup. Integrity checks cannot show what Google left out. Only open HTML from sources you trust.
-- Tested on Windows desktop Chrome and Edge, including a 264 MiB browser write and separate command-line checks on a synthetic 4.06 GiB ZIP64. We have not validated every library size, device or Takeout localization.
+- [Read our Windows test results](CHECKS.md). Chrome and Edge each handled one synthetic original over 4 GiB. A separate four-ZIP test verified 10,000 distinct placeholders across two accounts. Start small with your own library.
 
 ## Feedback
 

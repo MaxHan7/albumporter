@@ -27,6 +27,8 @@
 
 ## 使用真实文件
 
+[查看 Windows 实测和试用方法](CHECKS.md#中文实测)。Chrome 与 Edge 分别通过了单个超过 4 GiB 的合成原件测试。另一组四分包测试核对了两人合计 10,000 个不同原件的归属。真实图库建议先从小范围试起。
+
 可以先[检查 ZIP 分包](https://maxhan7.github.io/albumporter/takeout-zip-check.html#zh)。一次选择同一轮导出的 ZIP，填入预计末包号，确认缺号和重号。工具根据目录中可识别的媒体与 JSON 估算合并前的空间，不验证照片内容或预测准确节省量。[查看分包检查示例](https://albumporter.golden-teal-7070.chatgpt.site/takeout-zip-check.html#zh)。
 
 - 在 [Google Takeout](https://takeout.google.com/) 只选择 Google 相册，选择需要的年份和相册，使用 ZIP。记录分包总数并保留全部原包。导入时无需解压 Takeout ZIP。

@@ -4,6 +4,8 @@
 
 ## Choose a workspace
 
+[Check the limits we tested](CHECKS.md). A large file and a large number of files can stress different parts of a migration. Try a small representative export before committing a full drive.
+
 If you have many Takeout parts, start with the [ZIP checker](https://maxhan7.github.io/albumporter/takeout-zip-check.html#en). This companion tool reads the ZIP directories locally. It checks each recognized filename sequence against the last part number you supply. Without that number, it only checks through the highest selected number. A repeated number can still belong to a different file. Keep the originals. An estimate counts every selected, recognized media and JSON entry, including repeats. Leave more room for missing parts, indexes, future exports and backups.
 
 For an offline run, the [starter kit](starter/README.md) includes both tools, the videos and a three-ZIP exercise. It contains the exact v0.2.0 app from Releases.
