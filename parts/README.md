@@ -4,6 +4,8 @@
 
 A fictional Google Photos export runs from **001 to 005**. Try this on a computer with the six small practice ZIPs and generated photos. You can leave your own library alone.
 
+Still waiting on your real files? [Troubleshoot a failed download](downloads.md) or [mark parts on a fillable PDF](https://raw.githubusercontent.com/MaxHan7/albumporter/main/parts/AlbumPorter-Parts-en.pdf).
+
 1. Extract **Count-Five.zip** once. Leave the ZIPs inside **A** and **B** intact. In the checker, select all four from **A**. Leave the last part number blank. You see a gap at **002** and a repeat at **003**. The largest number you selected is **004**.
 2. Enter **5** as the expected last part number. Now the checker can also flag **005**. Only three distinct numbers are present.
 3. Add both ZIPs from **B** to the same list. Both gaps close. The repeat remains.
@@ -46,6 +48,8 @@ The [main app](https://maxhan7.github.io/albumporter/#en) can flag the conflict 
 **下载了 4 个 ZIP，怎么还缺 2 包？** 这份模拟的 Google 相册导出清单从 **001** 到 **005**。找一台电脑，跟着下面的步骤试一遍。练习里有六个小 ZIP，照片均为生成的示例图，无需使用自己的备份。
 
 [下载练习包 Count-Five.zip，约 286 KiB](https://raw.githubusercontent.com/MaxHan7/albumporter/main/parts/Count-Five.zip) · [打开分包检查](https://maxhan7.github.io/albumporter/takeout-zip-check.html#zh) · [核对 SHA-256](SHA256SUMS.txt)
+
+自己的文件还没下齐？可以先看[下载失败排查](downloads.md#下载失败怎么排查)，或[下载可勾选的分包清单](https://raw.githubusercontent.com/MaxHan7/albumporter/main/parts/AlbumPorter-Parts-zh.pdf)。
 
 1. 将 **Count-Five.zip** 解压一次。**A** 和 **B** 里的 ZIP 先保留原样。在检查器中选入 **A** 的四包，末包号留空。此时能看见缺 **002**，**003** 重号。选中的最大编号只有 **004**。
 2. 对照清单，把预计末包号填成 **5**。这时会多报一个缺号 **005**。手里的四个文件只占了三个编号。

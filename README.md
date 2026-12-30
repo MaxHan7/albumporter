@@ -8,7 +8,7 @@
 
 **On a Windows PC?** [Get the offline starter kit](starter/README.md). One ZIP includes the app, a separate ZIP checker, practice files and two short videos. Extract it and open `00-Start-Here.html`.
 
-**Four ZIPs downloaded, two still missing?** [Try a five-part export](parts/README.md) · [中文分包练习](parts/README.md#分包练习). Learn to spot a missing last part and a repeated number before touching your own files.
+**Four ZIPs downloaded, two still missing?** [Try a five-part export](parts/README.md) · [中文分包练习](parts/README.md#分包练习). [Troubleshoot failed downloads and get a printable checklist](parts/downloads.md).
 
 ![AlbumPorter. Merge Google Photos exports and keep a copy for each person.](images/cover.jpg)
 
