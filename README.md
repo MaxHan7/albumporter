@@ -2,7 +2,7 @@
 
 **Merge two Google Photos Takeout backups. Store shared photos once and keep each person’s albums.**
 
-[Open the app](https://maxhan7.github.io/albumporter/#en) · [Download for offline use](https://github.com/MaxHan7/albumporter/releases/latest/download/AlbumPorter.html) · [Website](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=en) · [中文版](README.zh-CN.md) · [Leave feedback](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=en#feedback)
+[Open the app](https://maxhan7.github.io/albumporter/#en) · [Download for offline use](https://github.com/MaxHan7/albumporter/releases/latest/download/AlbumPorter.html) · [Website](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=en) · [中文版](README.zh-CN.md) · [Google フォトの Takeout を整理する（日本語）](practice/ja/README.md) · [Leave feedback](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=en#feedback)
 
 **Both accounts have an album called Trip.** [Compare the two finished albums](practice/README.md) or [check a ZIP against Mia’s receipt](https://albumporter.golden-teal-7070.chatgpt.site/handoff?src=github&lang=en). You can try both on your phone with generated photos.
 

@@ -2,7 +2,7 @@
 
 **合并两个 Google 相册账号的 Takeout 备份。合照只存一份，家人各自保留相册。**
 
-[直接打开应用](https://maxhan7.github.io/albumporter/#zh) · [下载离线版](https://github.com/MaxHan7/albumporter/releases/latest/download/AlbumPorter.html) · [官网](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=zh) · [English](README.md) · [公测反馈](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=zh#feedback)
+[直接打开应用](https://maxhan7.github.io/albumporter/#zh) · [下载离线版](https://github.com/MaxHan7/albumporter/releases/latest/download/AlbumPorter.html) · [官网](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=zh) · [English](README.md) · [日本語ガイド](practice/ja/README.md) · [公测反馈](https://albumporter.golden-teal-7070.chatgpt.site/?src=github&lang=zh#feedback)
 
 **两人都有一本叫 Trip 的相册，合并后会混在一起吗？** [并排看两本相册](practice/README.md#中文练习)。每人都能拿走那张共同的日落，也能保留自己那张独有的照片。公测版免费，文件在本机处理。
 

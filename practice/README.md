@@ -1,6 +1,6 @@
 # Merge two Google Photos Takeout backups without mixing up the albums
 
-[中文练习](#中文练习) · [Open AlbumPorter](https://maxhan7.github.io/albumporter/#en) · [Download three practice ZIPs](https://raw.githubusercontent.com/MaxHan7/albumporter/main/practice/AlbumPorter-Practice.zip)
+[中文练习](#中文练习) · [日本語のファイル名で試す](ja/README.md) · [Open AlbumPorter](https://maxhan7.github.io/albumporter/#en) · [Download three practice ZIPs](https://raw.githubusercontent.com/MaxHan7/albumporter/main/practice/AlbumPorter-Practice.zip)
 
 Mia and Leo each have an album called **Trip**. Label the two accounts separately on import and keep the same label for every part of one account. Here are the actual personal copies from the exercise below, using generated photos. This combines backups on your computer. It does not change either Google account.
 
