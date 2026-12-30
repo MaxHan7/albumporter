@@ -1,0 +1,50 @@
+{
+  "format": "albumporter-view/1",
+  "title": "Leo",
+  "albums": [
+    {
+      "id": 0,
+      "source": "Leo",
+      "title": "Trip",
+      "folder": "Trip",
+      "files": [
+        "Photos/000001_Dusk.jpg",
+        "Photos/000002_Sunset.jpg"
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "file": "Photos/000001_Dusk.jpg",
+      "sha256": "29eac4e69e2c3d00c336659259f8e9ecd1093db5540c793b43d96de96529f4c4",
+      "bytes": 36586,
+      "names": [
+        "Dusk.jpg"
+      ],
+      "sources": [
+        "Leo"
+      ],
+      "albums": [
+        0
+      ],
+      "dates": []
+    },
+    {
+      "file": "Photos/000002_Sunset.jpg",
+      "sha256": "13435695873599515b3d35268088f64f73efbd1f3715041833aa6cc3adcb926e",
+      "bytes": 57324,
+      "names": [
+        "Sunset.jpg"
+      ],
+      "sources": [
+        "Leo"
+      ],
+      "albums": [
+        0
+      ],
+      "dates": [
+        "2025-12-26"
+      ]
+    }
+  ]
+}

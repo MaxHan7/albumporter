@@ -1,10 +1,26 @@
-# Two photos named Sunset.jpg
+# Merge two Google Photos Takeout backups without mixing up the albums
+
+[中文练习](#中文练习) · [Open AlbumPorter](https://maxhan7.github.io/albumporter/#en) · [Download three practice ZIPs](https://raw.githubusercontent.com/MaxHan7/albumporter/main/practice/AlbumPorter-Practice.zip)
+
+Mia and Leo each have an album called **Trip**. Label the two accounts separately on import and keep the same label for every part of one account. Here are the actual personal copies from the exercise below, using generated photos. This combines backups on your computer. It does not change either Google account.
+
+| Mia · Trip | Leo · Trip |
+|:---:|:---:|
+| <img src="result/sunset.jpg" width="290" alt="Sunset with a sailboat on the sea" /><br/>`Sunset.jpg` | <img src="result/sunset.jpg" width="290" alt="The same sunset under a different name" /><br/>`Dusk.jpg` |
+| <img src="result/village.jpg" width="290" alt="A village on a cliff" /><br/>`Cliff.jpg` | <img src="result/mountain.jpg" width="290" alt="Mount Fuji behind a lake" /><br/>`Sunset.jpg` |
+| [Mia.zip](https://raw.githubusercontent.com/MaxHan7/albumporter/main/practice/result/Mia.zip) · [Index](result/Mia-Albums.json) | [Leo.zip](https://raw.githubusercontent.com/MaxHan7/albumporter/main/practice/result/Leo.zip) · [Index](result/Leo-Albums.json) |
+
+**Only Mia has a date for the shared sunset.** Open the two indexes above and look for the hash starting with `29eac4e69e2c`. The file is identical. Mia’s copy lists December 27, 2025. The sample includes no date for Leo’s copy, so his index leaves that field empty.
+
+To see what each person can browse, extract the two example ZIPs into **separate folders**. Open each `Gallery.html` next to its `Photos` folder. [Check the ZIP hashes](result/SHA256SUMS.txt). The pictures above use the names from the original imports. The exported files have number prefixes.
+
+## Reproduce this result
 
 [Compare the two exported ZIPs in your browser](https://albumporter.golden-teal-7070.chatgpt.site/handoff?src=guide&lang=en). The online preview uses the two copies you get from this exercise. Check Mia.zip and Leo.zip against the same receipt. Only Mia.zip should match. You can also start with the original practice files below.
 
 **Can your archive keep two different pictures with the same name, spot the same picture under another name and leave a private photo out of a handoff?** Try it on four generated photos. No personal library required.
 
-[Open AlbumPorter](https://maxhan7.github.io/albumporter/#en) · [Get the practice kit, 393 KiB](https://raw.githubusercontent.com/MaxHan7/albumporter/main/practice/AlbumPorter-Practice.zip) · [Checksum](SHA256SUMS.txt) · [中文练习](#中文练习)
+[Get the practice kit, 393 KiB](https://raw.githubusercontent.com/MaxHan7/albumporter/main/practice/AlbumPorter-Practice.zip) · [Checksum](SHA256SUMS.txt)
 
 1. Extract the outer **AlbumPorter-Practice.zip** once. Leave the ZIP files in folders **A** and **B** compressed.
 2. In a new desktop Chrome or Edge tab, open the app. You can disconnect now. Choose **Import ZIPs**. Enter **Mia** as the source, select both ZIPs in **A**, keep **In memory** selected and choose **Organize**.
@@ -29,6 +45,20 @@ The in-memory workspace clears on refresh. With real photos, retain all original
 [Report a different result with this sample](https://github.com/MaxHan7/albumporter/issues/new/choose) · [Share a short vote](https://albumporter.golden-teal-7070.chatgpt.site/?src=guide&lang=en#feedback). Please leave private files and filenames out of public reports.
 
 ## 中文练习
+
+**两个 Google 相册账号里都有一本 Trip。** 导入时给两个账号分别命名，同一账号的后续分包继续用原来源名。下面就是练习包导出的两份个人副本，图片均为生成的示例。合并在本机进行，云端账号保持原样。
+
+| Mia 的 Trip | Leo 的 Trip |
+|:---:|:---:|
+| <img src="result/sunset.jpg" width="290" alt="海上的日落和帆船" /><br/>`Sunset.jpg` | <img src="result/sunset.jpg" width="290" alt="改过名的同一张日落" /><br/>`Dusk.jpg` |
+| <img src="result/village.jpg" width="290" alt="海边村庄" /><br/>`Cliff.jpg` | <img src="result/mountain.jpg" width="290" alt="湖畔的富士山" /><br/>`Sunset.jpg` |
+| [下载 Mia.zip](https://raw.githubusercontent.com/MaxHan7/albumporter/main/practice/result/Mia.zip) · [清单](result/Mia-Albums.json) | [下载 Leo.zip](https://raw.githubusercontent.com/MaxHan7/albumporter/main/practice/result/Leo.zip) · [清单](result/Leo-Albums.json) |
+
+**同一张日落，只有 Mia 的清单里有日期。** 打开上方两份清单，找摘要以 `29eac4e69e2c` 开头的原件。Mia 的记录是 2025 年 12 月 27 日。练习包里 Leo 的这张照片没有对应日期，他的清单就留空。两人的日期记录相互独立。
+
+把两份 ZIP 分别解压到不同的目录，打开各自的 `Gallery.html` 就能看到收件人看到的相册。`Photos` 目录要与它放在一起。上表写的是导入时的原名，导出文件名前会多一个编号。[核对压缩包摘要](result/SHA256SUMS.txt)。
+
+### 从三个原始分包开始练习
 
 [在网页里对照导出的两份 ZIP](https://albumporter.golden-teal-7070.chatgpt.site/handoff?src=guide&lang=zh)。页面用的就是这套练习文件导出的两份个人副本。试着核对小满的交接单，只有 Mia.zip 应该通过。也可以从下方原始练习包开始操作。
 

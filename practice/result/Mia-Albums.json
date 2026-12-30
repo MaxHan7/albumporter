@@ -1,0 +1,52 @@
+{
+  "format": "albumporter-view/1",
+  "title": "Mia",
+  "albums": [
+    {
+      "id": 0,
+      "source": "Mia",
+      "title": "Trip",
+      "folder": "Trip",
+      "files": [
+        "Photos/000001_Sunset.jpg",
+        "Photos/000002_Cliff.jpg"
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "file": "Photos/000001_Sunset.jpg",
+      "sha256": "29eac4e69e2c3d00c336659259f8e9ecd1093db5540c793b43d96de96529f4c4",
+      "bytes": 36586,
+      "names": [
+        "Sunset.jpg"
+      ],
+      "sources": [
+        "Mia"
+      ],
+      "albums": [
+        0
+      ],
+      "dates": [
+        "2025-12-27"
+      ]
+    },
+    {
+      "file": "Photos/000002_Cliff.jpg",
+      "sha256": "75626b66d61553f58b3fa87eef9b4aae56cac4186ee53faaec4c6f4fcc3f1bed",
+      "bytes": 59390,
+      "names": [
+        "Cliff.jpg"
+      ],
+      "sources": [
+        "Mia"
+      ],
+      "albums": [
+        0
+      ],
+      "dates": [
+        "2025-12-26"
+      ]
+    }
+  ]
+}
