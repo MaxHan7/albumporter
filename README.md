@@ -31,7 +31,7 @@ One quick privacy check from the video is worth trying. Leave out **Marina.jpg**
 
 ## Using real backups
 
-**Will the backup fit?** [Compare one drive with two](https://maxhan7.github.io/albumporter/takeout-disk-space.html#en). Enter the free space you see now and the ZIPs you still need to download. Leave the expanded size blank to see how much room is left for the archive. AlbumPorter reads independent ZIPs directly.
+**Will the backup fit?** [Get the offline disk calculator](https://raw.githubusercontent.com/MaxHan7/albumporter/main/parts/AlbumPorter-Space.zip) · [Example and file hashes](parts/downloads.md#will-180-gb-of-zips-fit-on-my-drive). Extract the tool ZIP and open `AlbumPorter-Space.html`. Enter the free space you see now and the ZIPs you still need to download. Leave the expanded size blank to see how much room is left for the archive. AlbumPorter reads independent ZIPs directly.
 
 [Check your ZIPs first](https://maxhan7.github.io/albumporter/takeout-zip-check.html#en). Keep one export together, enter its expected last part number and look for gaps or repeats. The checker reads ZIP directories to estimate space for recognized media and JSON before merging. It cannot verify the photos or predict exact savings. [See a worked example](https://albumporter.golden-teal-7070.chatgpt.site/takeout-zip-check.html#en).
 

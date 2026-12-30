@@ -29,7 +29,7 @@
 
 ## 使用真实文件
 
-**硬盘装得下吗？** [比较同盘和分盘的用量](https://maxhan7.github.io/albumporter/takeout-disk-space.html#zh)。填当前可用空间和还要下载的 ZIP 大小。暂时不知道展开量就留空，先看有多少空间留给归档。独立的 Takeout ZIP 可以直接导入。
+**硬盘装得下吗？** [下载离线空间计算器](https://raw.githubusercontent.com/MaxHan7/albumporter/main/parts/AlbumPorter-Space.zip) · [示例和校验值](parts/downloads.md#下载失败怎么排查)。解压工具包，打开 `AlbumPorter-Space.html`。填当前可用空间和还要下载的 ZIP 大小。暂时不知道展开量就留空，先看有多少空间留给归档。独立的 Takeout ZIP 可以直接导入。
 
 [查看 Windows 实测和试用方法](CHECKS.md#中文实测)。Chrome 与 Edge 分别通过了单个超过 4 GiB 的合成原件测试。另一组四分包测试核对了两人合计 10,000 个不同原件的归属。真实图库建议先从小范围试起。
 

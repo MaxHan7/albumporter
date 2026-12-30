@@ -4,7 +4,7 @@
 
 ## Choose a workspace
 
-[Plan disk space for a Google Photos Takeout backup](https://maxhan7.github.io/albumporter/takeout-disk-space.html#en) · [中文空间计算](https://maxhan7.github.io/albumporter/takeout-disk-space.html#zh). The calculator works before or after a download. You type numbers only. It does not open files, measure your drives or send your estimates. Use **Start blank** for a fresh plan.
+[Plan disk space for a Google Photos Takeout backup](parts/downloads.md#will-180-gb-of-zips-fit-on-my-drive) · [中文示例与下载](parts/downloads.md#下载失败怎么排查). The calculator works before or after a download. You type numbers only. It does not open files, measure your drives or send your estimates. Use **Start blank** for a fresh plan.
 
 Enter the free space on the drive where you will build the archive. Add only **new** downloads, the expanded media and JSON for **all** parts, any new exports on this drive, and a margin you choose for indexes, temporary files and disk overhead. A second drive can hold the new ZIPs. Check that drive separately. The calculation does not assume any savings from merging identical files. Keep room for an independent backup as well.
 
