@@ -4,6 +4,12 @@
 
 ## Choose a workspace
 
+[Plan disk space for a Google Photos Takeout backup](https://maxhan7.github.io/albumporter/takeout-disk-space.html#en) · [中文空间计算](https://maxhan7.github.io/albumporter/takeout-disk-space.html#zh). The calculator works before or after a download. You type numbers only. It does not open files, measure your drives or send your estimates. Use **Start blank** for a fresh plan.
+
+Enter the free space on the drive where you will build the archive. Add only **new** downloads, the expanded media and JSON for **all** parts, any new exports on this drive, and a margin you choose for indexes, temporary files and disk overhead. A second drive can hold the new ZIPs. Check that drive separately. The calculation does not assume any savings from merging identical files. Keep room for an independent backup as well.
+
+For offline use, [download the calculator ZIP](https://raw.githubusercontent.com/MaxHan7/albumporter/main/parts/AlbumPorter-Space.zip), [check its SHA-256](parts/Space-SHA256.txt), extract it and open `AlbumPorter-Space.html`. This separate tool is not included in the v0.2.0 starter kit.
+
 [Check the limits we tested](CHECKS.md). A large file and a large number of files can stress different parts of a migration. Try a small representative export before committing a full drive.
 
 If you have many Takeout parts, start with the [ZIP checker](https://maxhan7.github.io/albumporter/takeout-zip-check.html#en). This companion tool reads the ZIP directories locally. It checks each recognized filename sequence against the last part number you supply. Without that number, it only checks through the highest selected number. A repeated number can still belong to a different file. Keep the originals. An estimate counts every selected, recognized media and JSON entry, including repeats. Leave more room for missing parts, indexes, future exports and backups.

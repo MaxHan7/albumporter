@@ -12,6 +12,19 @@
 | A link has expired | Request a fresh export. Give the new request its own folder and worksheet. Part 003 in a later request may contain different photos. |
 | The numbers look complete but an archive will not open | Keep both the failed file and any replacement. Check the original list, ZIP readability and the import log before sharing. Leave the originals and another backup intact. |
 
+## Will 180 GB of ZIPs fit on my drive?
+
+[Get the offline calculator](https://raw.githubusercontent.com/MaxHan7/albumporter/main/parts/AlbumPorter-Space.zip) · [SHA-256](Space-SHA256.txt). Extract this one ZIP and open `AlbumPorter-Space.html`. The calculator takes numbers only. It never opens your archives or transmits your entries.
+
+[Compare both drive layouts](https://maxhan7.github.io/albumporter/takeout-disk-space.html#en). In the fictional example, the work drive has 300 GB free. We still need to download 180 GB of ZIPs. We budget 190 GB for expanded media and JSON, 40 GB for new copies and 10 GB for overhead. Choose your own reserve.
+
+| Where the new ZIPs go | Budget on the work drive | Difference |
+| --- | --- | --- |
+| Same drive | 180 + 190 + 40 + 10 = 420 GB | Short by 120 GB |
+| Second drive | 190 + 40 + 10 = 240 GB | 60 GB left on the work drive. The second drive needs 180 GB plus overhead. |
+
+If the ZIPs are **already saved**, check the current free space again and enter **0** for remaining downloads. Keep the saved ZIPs. AlbumPorter reads them without a separate extraction step. If you have no estimate for the expanded files, clear that field. You will see a limit for the archive. The size reported by a cloud account cannot tell you the final disk usage.
+
 ## Keep one sheet per request
 
 1. Download the [blank PDF](https://raw.githubusercontent.com/MaxHan7/albumporter/main/parts/AlbumPorter-Parts-en.pdf). Open it in a PDF reader that supports forms or print the pages you need. Use a short batch code, the last number on the download list and the deadline if shown. Keep account names, file names and private links out of the sheet.
@@ -36,6 +49,19 @@ No form data is submitted by this PDF. Its two links open websites. The sheet co
 | 有一包总是下载中断 | 记下编号，把未完成的文件单独放好。原清单还有效时，找到对应编号再下载。[Google 的说明](https://support.google.com/accounts/answer/3024190?hl=zh-Hans)提到归档通常约七天过期，每个归档文件最多下载五次。截止时间以你的页面为准。 |
 | 下载链接已过期 | 重新申请导出，另建文件夹和清单。新旧两轮的 003 可能包含不同照片，不能直接混在一起补号。 |
 | 编号齐全却有 ZIP 打不开 | 先保留原包和重下的文件。分发前核对下载清单、文件可读性和导入日志。保留原件和另一份独立备份。 |
+
+### 要下 180 GB 的 ZIP，怎么判断硬盘够不够？
+
+[下载离线计算器](https://raw.githubusercontent.com/MaxHan7/albumporter/main/parts/AlbumPorter-Space.zip) · [校验值](Space-SHA256.txt)。解压这个工具包，打开 `AlbumPorter-Space.html`。只填数值，不读取硬盘或照片，也不上传填写的内容。
+
+[比较同盘和分盘的用量](https://maxhan7.github.io/albumporter/takeout-disk-space.html#zh)。这个虚构例子里，工作盘可用 300 GB，待下载的 ZIP 共 180 GB。假设媒体与 JSON 展开量为 190 GB，另存副本要 40 GB，再留 10 GB 给索引、临时文件等。预留量请按自己的情况调整。
+
+| 新 ZIP 放在哪里 | 工作盘预算 | 差额 |
+| --- | --- | --- |
+| 和归档放在同一块盘 | 180 + 190 + 40 + 10 = 420 GB | 还差 120 GB |
+| 另一块盘 | 190 + 40 + 10 = 240 GB | 工作盘还余 60 GB。另盘需要 180 GB，再加写入余量。 |
+
+如果 ZIP **已经下齐**，请重新看工作盘当前可用空间，待下载量填 **0**。保留原包，AlbumPorter 直接读取独立 ZIP，无需预先解压一套。暂时不知道展开量就留空，先看能给归档留多少。云端用量不能直接用来预测本地占用。
 
 ### 每次导出用一份空白清单
 
