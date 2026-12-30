@@ -16,7 +16,7 @@
 
 [Get the offline calculator](https://raw.githubusercontent.com/MaxHan7/albumporter/main/parts/AlbumPorter-Space.zip) · [SHA-256](Space-SHA256.txt). Extract this one ZIP and open `AlbumPorter-Space.html`. The calculator takes numbers only. It never opens your archives or transmits your entries.
 
-In the fictional example, the work drive has 300 GB free. We still need to download 180 GB of ZIPs. We budget 190 GB for expanded media and JSON, 40 GB for new copies and 10 GB for overhead. Choose your own reserve.
+[Compare one drive with two](https://maxhan7.github.io/albumporter/takeout-disk-space.html#en). In the fictional example, the work drive has 300 GB free. We still need to download 180 GB of ZIPs. We budget 190 GB for expanded media and JSON, 40 GB for new copies and 10 GB for overhead. Choose your own reserve.
 
 | Where the new ZIPs go | Budget on the work drive | Difference |
 | --- | --- | --- |
@@ -54,7 +54,7 @@ No form data is submitted by this PDF. Its two links open websites. The sheet co
 
 [下载离线计算器](https://raw.githubusercontent.com/MaxHan7/albumporter/main/parts/AlbumPorter-Space.zip) · [校验值](Space-SHA256.txt)。解压这个工具包，打开 `AlbumPorter-Space.html`。只填数值，不读取硬盘或照片，也不上传填写的内容。
 
-这个虚构例子里，工作盘可用 300 GB，待下载的 ZIP 共 180 GB。假设媒体与 JSON 展开量为 190 GB，另存副本要 40 GB，再留 10 GB 给索引、临时文件等。预留量请按自己的情况调整。
+[比较同盘和分盘的用量](https://maxhan7.github.io/albumporter/takeout-disk-space.html#zh)。这个虚构例子里，工作盘可用 300 GB，待下载的 ZIP 共 180 GB。假设媒体与 JSON 展开量为 190 GB，另存副本要 40 GB，再留 10 GB 给索引、临时文件等。预留量请按自己的情况调整。
 
 | 新 ZIP 放在哪里 | 工作盘预算 | 差额 |
 | --- | --- | --- |
