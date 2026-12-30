@@ -1,0 +1,80 @@
+{
+  "format": "albumporter-view/1",
+  "title": "Count Five",
+  "albums": [],
+  "photos": [
+    {
+      "file": "Photos/000001_Scene-001.jpg",
+      "sha256": "13435695873599515b3d35268088f64f73efbd1f3715041833aa6cc3adcb926e",
+      "bytes": 57324,
+      "names": [
+        "Scene-001.jpg"
+      ],
+      "sources": [
+        "Count Five"
+      ],
+      "albums": [],
+      "dates": [
+        "2025-12-22"
+      ]
+    },
+    {
+      "file": "Photos/000002_Scene-003.jpg",
+      "sha256": "29eac4e69e2c3d00c336659259f8e9ecd1093db5540c793b43d96de96529f4c4",
+      "bytes": 36586,
+      "names": [
+        "Scene-003.jpg"
+      ],
+      "sources": [
+        "Count Five"
+      ],
+      "albums": [],
+      "dates": []
+    },
+    {
+      "file": "Photos/000003_Scene-004.jpg",
+      "sha256": "75626b66d61553f58b3fa87eef9b4aae56cac4186ee53faaec4c6f4fcc3f1bed",
+      "bytes": 59390,
+      "names": [
+        "Scene-004.jpg"
+      ],
+      "sources": [
+        "Count Five"
+      ],
+      "albums": [],
+      "dates": [
+        "2025-12-26"
+      ]
+    },
+    {
+      "file": "Photos/000004_Scene-002.jpg",
+      "sha256": "9a59ad48606ae039b4afe9542ccb1e0eaa39f194e622f8b87558f520ff2b57a1",
+      "bytes": 54665,
+      "names": [
+        "Scene-002.jpg"
+      ],
+      "sources": [
+        "Count Five"
+      ],
+      "albums": [],
+      "dates": [
+        "2025-12-23"
+      ]
+    },
+    {
+      "file": "Photos/000005_Scene-005.jpg",
+      "sha256": "1ac2efaf9901d0c84365b6ae0f5e718928641ec4e50cfd56f08b8bbb08f9e47a",
+      "bytes": 41857,
+      "names": [
+        "Scene-005.jpg"
+      ],
+      "sources": [
+        "Count Five"
+      ],
+      "albums": [],
+      "dates": [
+        "2025-12-27"
+      ]
+    }
+  ]
+}
