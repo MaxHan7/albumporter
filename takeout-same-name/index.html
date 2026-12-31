@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Same name, same size. Which Google Takeout photos are duplicates? | AlbumPorter</title>
+<meta name="description" content="Try four sample photos from two Google Photos Takeout backups. See why a name and size check misses a mountain, then verify both personal copies offline.">
+<meta name="theme-color" content="#fbfaf6">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://maxhan7.github.io/albumporter/takeout-same-name/">
+<link rel="alternate" hreflang="en" href="https://maxhan7.github.io/albumporter/takeout-same-name/">
+<link rel="alternate" hreflang="zh-Hans" href="https://maxhan7.github.io/albumporter/takeout-same-name/zh.html">
+<link rel="alternate" hreflang="x-default" href="https://maxhan7.github.io/albumporter/takeout-same-name/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Same name, same size. Which Google Takeout photos are duplicates? | AlbumPorter">
+<meta property="og:description" content="Try four sample photos from two Google Photos Takeout backups. See why a name and size check misses a mountain, then verify both personal copies offline.">
+<meta property="og:url" content="https://maxhan7.github.io/albumporter/takeout-same-name/">
+<meta property="og:image" content="https://maxhan7.github.io/albumporter/takeout-same-name/fuji.jpg">
+<meta property="og:image:alt" content="A snowy mountain seen across the lake">
+<link rel="icon" type="image/svg+xml" href="./icon.svg">
+<link rel="stylesheet" href="./guide.css">
+<script src="./check.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#guide">Skip to the example</a>
+<header><nav class="shell" aria-label="Main navigation">
+<a class="brand" href="https://maxhan7.github.io/albumporter/#en" aria-label="AlbumPorter"><img width="38" height="38" src="./icon.svg" alt="">AlbumPorter</a>
+<a class="language" href="./zh.html" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+<a class="open" href="https://maxhan7.github.io/albumporter/#en" target="_blank" rel="noopener noreferrer">Open app <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+</nav></header>
+<main id="guide" class="shell">
+<section class="hero" aria-labelledby="title">
+<div class="intro">
+<div class="rubric"><span aria-hidden="true"></span>Google Photos Takeout</div>
+<h1 id="title">Three files. <em>One missing photo.</em></h1>
+<p class="lead">Mia and Leo each backed up two photos. All four PNGs are 504,725 bytes. Both methods keep three files. Only one keeps the mountain.</p>
+</div>
+<div class="action">
+<div class="controls">
+<button hidden type="button" id="verify" aria-controls="status" data-idle="Check the sample ZIP" data-again="Try again" data-busy="Checking…" data-ok="Sample verified"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true" focusable="false"><path d="m12 2 8 3v6c0 6-8 11-8 11S4 17 4 11V5z"/><path d="m8 11 3 3 5-5"/></svg><span>Check the sample ZIP</span></button>
+<a class="method" href="#files">See all four files <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true" focusable="false"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+</div>
+<p class="cost">Loads one 1.93 MiB sample. No personal files needed.</p>
+<p id="status" role="status" aria-live="polite" data-fail="Couldn’t verify this sample. Check your connection and try again. No personal files were read." data-success="Checked all four PNGs. The two files named IMG_0001.png differ. Only the two sunsets match byte for byte." data-slow="Still loading the sample. You can read the two file lists below."></p>
+<noscript><p>The live check requires JavaScript. You can still download the practice ZIP below.</p></noscript>
+</div>
+<div class="compare" aria-label="Two ways to combine the same four sample photos" role="group">
+<section class="strip miss" aria-labelledby="heuristic">
+<div class="caption"><h2 id="heuristic">Name and size</h2><b><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v6m0 4h.01"/></svg> 2 distinct photos</b></div>
+<div class="photos"><figure><img src="./cat.jpg" width="504" height="333" alt="A ginger cat sleeping in a sunny window"><figcaption>Mia</figcaption></figure><figure><img src="./sunset.jpg" width="504" height="333" alt="A sailboat at sunset"><figcaption>Mia</figcaption></figure><figure><img src="./sunset.jpg" width="504" height="333" alt="A sailboat at sunset"><figcaption>Leo</figcaption></figure></div>
+<p>The cat and mountain share a filename. Keeping the first skips the mountain and counts the sunset twice.</p>
+</section>
+<section class="strip ok" aria-labelledby="bytes">
+<div class="caption"><h2 id="bytes">File contents</h2><b><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6"/></svg> 3 distinct photos</b></div>
+<div class="photos"><figure><img src="./cat.jpg" width="504" height="333" alt="A ginger cat sleeping in a sunny window"><figcaption>Mia</figcaption></figure><figure><img src="./sunset.jpg" width="504" height="333" alt="A sailboat at sunset"><figcaption>Mia + Leo</figcaption></figure><figure><img src="./fuji.jpg" width="504" height="333" alt="A snowy mountain seen across the lake"><figcaption>Leo</figcaption></figure></div>
+<p>Keep both photos called IMG_0001.png. Store the identical sunset once and keep it in both albums.</p>
+</section>
+</div>
+</section>
+<section id="files" aria-labelledby="files-head">
+<div class="chapter"><span>01</span><h2 id="files-head">What was in each backup?</h2></div>
+<p class="section-lead">Both people have an album called Weekend. The first 12 characters of each SHA-256 are shown below. Compare the two sunsets, even though Leo renamed his copy.</p>
+<div class="people"><section><h3><span>Mia</span> / Weekend</h3><div class="entry"><img src="./cat.jpg" width="504" height="333" alt="A ginger cat sleeping in a sunny window"><div><b>IMG_0001.png</b><code>64b5d99d0692…</code></div></div><div class="entry"><img src="./sunset.jpg" width="504" height="333" alt="A sailboat at sunset"><div><b>IMG_0002.png</b><code>b29020dfb328…</code></div></div></section><section><h3><span>Leo</span> / Weekend</h3><div class="entry"><img src="./fuji.jpg" width="504" height="333" alt="A snowy mountain seen across the lake"><div><b>IMG_0001.png</b><code>89221cfccaaa…</code></div></div><div class="entry"><img src="./sunset.jpg" width="504" height="333" alt="A sailboat at sunset"><div><b>Sail.png</b><code>b29020dfb328…</code></div></div></section></div>
+<details>
+<summary>How the sample works and full SHA-256 values</summary>
+<div class="detail-text">
+<p>We used three AI-generated pictures and saved them as 504 × 333 PNGs with compression turned off. This makes their sizes match on purpose. The thumbnail previews use JPEG. The check downloads just the fixed practice ZIP, verifies its full digest, then checks the four PNGs inside. It compares all the bytes of matching files.</p>
+<dl><dt>Mia / IMG_0001.png</dt><dd><code>64b5d99d0692a4394848c1369764852959d773a5d0b9753ede338ee2a2ec36d7</code></dd><dt>Mia / IMG_0002.png</dt><dd><code>b29020dfb328a741ddf3b353f15359b5d43dc6ddee8222020bcc3b8fb4cd9cd5</code></dd><dt>Leo / IMG_0001.png</dt><dd><code>89221cfccaaaf893dbd578a8fb413e1da870b0ddec42a969e8a8163394a1ee25</code></dd><dt>Leo / Sail.png</dt><dd><code>b29020dfb328a741ddf3b353f15359b5d43dc6ddee8222020bcc3b8fb4cd9cd5</code></dd></dl>
+<p>The first example simulates keeping the first file with a given name and size, starting with Mia. No files are changed. A crop, edited metadata or a new encoding can change the bytes even when two pictures look the same. Keep both versions until you review them.</p>
+</div>
+</details>
+</section>
+<section id="try" aria-labelledby="try-head">
+<div class="chapter"><span>02</span><h2 id="try-head">Check both personal copies</h2></div>
+<div class="how">
+<div>
+<p>Try the free beta in a fresh Chrome or Edge tab on Windows. The app can work offline after it loads. Importing replaces its built-in demo.</p>
+<div class="controls">
+<a class="primary" href="./AlbumPorter-Same-Size.zip" download="AlbumPorter-Same-Size.zip"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true" focusable="false"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Get practice ZIP</a>
+<a class="method" href="https://maxhan7.github.io/albumporter/#en" target="_blank" rel="noopener noreferrer">Open app <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+</div>
+<p class="cost">ZIP · 1.93 MiB · <a href="./SHA256SUMS.txt">SHA-256</a></p>
+</div>
+<ol><li>Unzip the practice pack once. Leave the ZIPs inside <b>Mia</b> and <b>Leo</b> intact.</li><li>Use <b>Import ZIPs</b> for Mia. Keep <b>In memory</b> selected, then choose <b>Organize</b>. Import Leo’s ZIP as a <b>New source</b>. Look for one original in both accounts.</li><li>Choose <b>Export a copy</b> for each person. Use <b>Verify now</b> on each saved ZIP. Extract to separate folders and open both <b>Gallery.html</b> files. Only Leo should see the mountain. Both should see the sunset.</li></ol>
+</div>
+</section>
+<aside><span>Where did you get stuck?</span><a href="https://albumporter.golden-teal-7070.chatgpt.site/?src=guide&amp;lang=en#feedback" rel="noreferrer">Give feedback without sending photos <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></aside>
+</main>
+<footer class="shell">
+<p>This example compares files already on disk. It cannot verify that Google exported every photo. Keep your backups. Personal ZIPs retain original metadata and are not encrypted.</p>
+<div class="more">
+<a href="https://maxhan7.github.io/albumporter/takeout-zip-check.html#en">Check missing ZIPs</a>
+<a href="https://maxhan7.github.io/albumporter/takeout-disk-space.html#en">Plan disk space</a>
+<a href="https://github.com/MaxHan7/albumporter/blob/main/CHECKS.md">Test notes <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+</div>
+</footer>
+</body>
+</html>
