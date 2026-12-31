@@ -27,6 +27,19 @@ We created two accounts with two independent ZIPs each. Each account had 6,000 m
 
 The small placeholders let us check many relationships without moving a real library. These timings and counts cannot predict how fast a terabyte of photos will import. The test does not establish support for every Takeout layout, metadata variant or file format.
 
+## Two files with the same name and size
+
+[Check four PNGs in the browser](https://maxhan7.github.io/albumporter/takeout-same-name/) or [get the two-account exercise](https://maxhan7.github.io/albumporter/takeout-same-name/AlbumPorter-Same-Size.zip). We saved three AI-generated images as uncompressed 504 × 333 PNGs, all 504,725 bytes. We used one of them twice.
+
+| Backup | IMG_0001.png | Other file |
+| --- | --- | --- |
+| Mia | Cat · `64b5d99d0692` | Sunset · IMG_0002.png · `b29020dfb328` |
+| Leo | Mountain · `89221cfccaaa` | Sunset · Sail.png · `b29020dfb328` |
+
+These are the first 12 characters of each SHA-256. Keeping the first file with each name and size, starting with Mia, would discard the mountain and store the sunset twice.
+
+We tested the offline file and the hosted v0.2.0 app in Chrome and Edge on Windows. With the network disconnected after loading, we imported one ZIP per source. We verified each personal export, checked every PNG against its input byte for byte, then opened each gallery. Both galleries had a Weekend album with two photos. Only the sunset appeared in both. Matching a file count alone would have missed the error.
+
 ## Repeat the part that matters to you
 
 1. [Try two copies on your phone](https://albumporter.golden-teal-7070.chatgpt.site/handoff?lang=en&src=guide) or [use the three practice ZIPs on a PC](practice/README.md). Both use fictional examples.
@@ -52,6 +65,14 @@ The small placeholders let us check many relationships without moving a real lib
 2. 保留一份独立备份。选小范围的真实导出，在单独的空目录里试。每个账号使用不同来源名。核对分包数量和跳过的项目。
 3. 导出个人副本并核对保存的 ZIP。解压到新目录，打开 `Gallery.html`。选几张自己熟悉的照片，对照日期和相册，另用可信播放器试播重要视频。分享前检查原始定位等信息。
 4. 保留原始 ZIP 与独立备份。核对只能确认文件与清单一致，不能证明发送者身份或原始导出的完整性。
+
+### 文件名和字节数一样，为什么还得核对？
+
+[用手机看对照](https://maxhan7.github.io/albumporter/takeout-same-name/zh.html) · [下载两份模拟备份](https://maxhan7.github.io/albumporter/takeout-same-name/AlbumPorter-Same-Size.zip)。将三张 AI 生成的图片保存为相同尺寸、关闭压缩的 PNG，再给其中一张改名复制。四个文件都是 504,725 字节。
+
+两个来源的 `IMG_0001.png` 分别是橘猫和雪山。真正相同的日落却叫 `IMG_0002.png` 和 `Sail.png`。先读 Mia，遇到同名同大小就跳过，最后会保留橘猫和两份日落，少了雪山。只数文件看不出问题。
+
+用 Windows 版 Chrome 和 Edge 分别打开离线版和网页版，载入后断网导入。实测每个来源的 Weekend 相册各有两张，只有日落重合。每份个人 ZIP 均通过应用核对，另将导出的 PNG 和相应输入逐字节比对，并单独打开两份离线相册核实。
 
 ## Build checked
 
