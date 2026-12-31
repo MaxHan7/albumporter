@@ -2,6 +2,8 @@
 
 [中文实测](#中文实测) · [Free beta v0.2.0](https://github.com/MaxHan7/albumporter/releases/tag/v0.2.0) · [Check your ZIPs](https://maxhan7.github.io/albumporter/takeout-zip-check.html#en)
 
+[Where did my duplicate go?](#trace-a-duplicate) · [重复照片去了哪里？](#追查重复照片)
+
 **Try a small copy first.** We tested two different limits on Windows with Chrome 159 and Edge 159, using the published single-file app. The first test stressed file size. The second stressed the number of files and their metadata. The results are from the project team, using synthetic data on one computer.
 
 ## One original over 4 GiB
@@ -40,6 +42,20 @@ These are the first 12 characters of each SHA-256. Keeping the first file with e
 
 We tested the offline file and the hosted v0.2.0 app in Chrome and Edge on Windows. With the network disconnected after loading, we imported one ZIP per source. We verified each personal export, checked every PNG against its input byte for byte, then opened each gallery. Both galleries had a Weekend album with two photos. Only the sunset appeared in both. Matching a file count alone would have missed the error.
 
+## Trace a duplicate
+
+**If you search for `Sail.png` and see `IMG_0002.png`, open the photo.** Both names belong to the same sunset. The title shows one name. **All sources** lists both paths and the ZIP each came from.
+
+1. Extract the [practice pack](https://maxhan7.github.io/albumporter/takeout-same-name/AlbumPorter-Same-Size.zip) once. In the [desktop app](https://maxhan7.github.io/albumporter/#en), import Mia’s inner ZIP under **Mia**. Import Leo’s ZIP as a new source called **Leo**. Leave both inner ZIPs intact.
+2. In **Photos → Copies**, open the sunset. In this example, importing Leo first changes the displayed name to `Sail.png`. Either order gives the same original. **Download original** saved a byte-for-byte match to both inputs in our tests.
+3. Return to **All**, clear the filters and search for `IMG_0001.png`. You should see the cat and the mountain. Compare their full SHA-256 values. They differ even though their names and sizes match.
+
+![Sunset with Mia’s IMG_0002.png and Leo’s Sail.png listed under All sources in the free app](practice/trace/sunset-en.png)
+
+**Why does Verify all say 4 / 4 for three photos?** Open **Import log → Source CSV** or [view the six-row example](practice/trace/Sources.csv). Each ZIP contains two PNGs and one album JSON. The two sunset rows point to the same stored `file`. The two JSON rows also share a file. That leaves three media files and one JSON to check. If ZIP names match, compare `source` and `archive_sha256` to identify the inputs.
+
+Keep your own CSV private. It can reveal names, paths and album titles. A successful check covers files in this library. Keep the original ZIPs and an independent backup.
+
 ## Repeat the part that matters to you
 
 1. [Try two copies on your phone](https://albumporter.golden-teal-7070.chatgpt.site/handoff?lang=en&src=guide) or [use the three practice ZIPs on a PC](practice/README.md). Both use fictional examples.
@@ -73,6 +89,20 @@ We tested the offline file and the hosted v0.2.0 app in Chrome and Edge on Windo
 两个来源的 `IMG_0001.png` 分别是橘猫和雪山。真正相同的日落却叫 `IMG_0002.png` 和 `Sail.png`。先读 Mia，遇到同名同大小就跳过，最后会保留橘猫和两份日落，少了雪山。只数文件看不出问题。
 
 用 Windows 版 Chrome 和 Edge 分别打开离线版和网页版，载入后断网导入。实测每个来源的 Weekend 相册各有两张，只有日落重合。每份个人 ZIP 均通过应用核对，另将导出的 PNG 和相应输入逐字节比对，并单独打开两份离线相册核实。
+
+### 追查重复照片
+
+**搜索 `Sail.png` 却看到 `IMG_0002.png`，可以点开这张日落。** 详情标题只显示一个文件名。「全部来源」会列出两个名字各自的路径和 ZIP。
+
+1. 解压一次[练习包](https://maxhan7.github.io/albumporter/takeout-same-name/AlbumPorter-Same-Size.zip)，保留里面两个 ZIP 的原样。在[电脑版应用](https://maxhan7.github.io/albumporter/#zh)先用 Mia 这个来源导入她的 ZIP，再新建来源 Leo，导入他的 ZIP。
+2. 点「照片库 → 有副本」，打开日落。在这组练习中，若先导入 Leo，标题会显示 `Sail.png`。两种顺序下，点「下载原件」得到的文件都和两份输入逐字节相同。
+3. 回到「全部」，清除筛选，搜索 `IMG_0001.png`。这次能看到橘猫和雪山。分别点开看完整的 SHA-256，两个值不同。文件名和大小都相同的两张照片也保留了下来。
+
+![免费版的日落详情里同时列出 Mia 的 IMG_0002.png 和 Leo 的 Sail.png，以及各自的来源 ZIP](practice/trace/sunset-zh.png)
+
+**明明只有三张照片，为什么完整校验显示 4 / 4？** 在「归档记录」点「来源 CSV」，或[查看六行示例](practice/trace/Sources.csv)。每个 ZIP 都有两张照片和一份相册 JSON。两行日落指向同一个归档文件，两个 JSON 也指向同一个文件。查看 `file` 列就能数出三份原图和一份 JSON。两个 ZIP 恰好同名时，结合 `source` 和 `archive_sha256` 区分。
+
+自家清单里可能有人名、目录和相册标题，请勿公开。校验通过只说明已归档的文件与记录一致。保留原始 ZIP 和独立备份。
 
 ## Build checked
 
